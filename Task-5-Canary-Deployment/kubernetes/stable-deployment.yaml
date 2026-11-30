@@ -1,0 +1,26 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: stable-app
+  namespace: canary-lab
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: canary-demo
+      version: stable
+  template:
+    metadata:
+      labels:
+        app: canary-demo
+        version: stable
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.27
+          ports:
+            - containerPort: 80
+          command: ["/bin/sh", "-c"]
+          args:
+            - echo '<h1>STABLE VERSION - NGINX 1.27</h1>' > /usr/share/nginx/html/index.html && nginx -g 'daemon off;'
