@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Lab submission screenshots and archives
+**/*-Screenshots/
+Lab4-DevOps-Screenshots/
+Lab4-DevOps-Screenshots.zip
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+**/secrets/
+
+# Logs
+*.log
+logs/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Kubernetes local configuration
+.kube/
+kubeconfig
+
+# Editor files
+.vscode/
+.idea/
+
+# Generated disaster recovery backups
+Task-1-Disaster-Recovery/backups/*.tar.gz
+
+# Local Docker environment inventory
+documentation/environment-inventory/
+
+# Python cache directories
+**/__pycache__/
