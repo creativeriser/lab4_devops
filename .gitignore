@@ -55,3 +55,6 @@ documentation/environment-inventory/
 
 # Python cache directories
 **/__pycache__/
+
+# Task 4 local Kubernetes certificate
+Task-4-Secret-Management/vault/kubernetes-ca.crt
