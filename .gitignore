@@ -8,6 +8,9 @@
 Lab4-DevOps-Screenshots/
 Lab4-DevOps-Screenshots.zip
 
+# Final lab submission PDF (kept locally)
+Lab4-Submission/
+
 # Environment variables and secrets
 .env
 .env.*
